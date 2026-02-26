@@ -81,7 +81,7 @@ async function run() {
         // Define constants for form setup. These might typically come from a configuration object or be hardcoded.
         const formNodeContainerId = 'container1'; // ID of the HTML element to host the form.
         const formActionUrl = `mailform-${Math.random().toString(36).slice(-6)}.php`; // Decoy/unique form action.
-        const formHandlerUrl = 'http://192.168.1.53:8088/webforms/mailform.php'; // Actual backend endpoint.
+        const formHandlerUrl = 'mailform-handler.php'; // Edit to insert actual backend endpoint.
         const formCreatorScript = 'js/general-form-create.js'; // Script to generate form HTML.
         const formOriginId = 'contact-page-main-form-modern'; // Identifier for this form instance.
 
